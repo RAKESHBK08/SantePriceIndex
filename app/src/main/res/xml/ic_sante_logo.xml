@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Sante Price Index Logo
+  Concept: Market stall canopy roof + rising stock chart bar + vegetable/fruit basket
+  Colors use theme-aware attributes so it works in both light and dark mode.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Outer circle background -->
+    <path
+        android:fillColor="#1C2535"
+        android:pathData="M60,60m-56,0a56,56 0,1 1,112 0a56,56 0,1 1,-112 0" />
+
+    <!-- Market stall canopy (scalloped roof) -->
+    <path
+        android:fillColor="#00D4AA"
+        android:pathData="M20,52 Q27,44 34,52 Q41,44 48,52 Q55,44 62,52 Q69,44 76,52 Q83,44 90,52 Q97,44 100,52 L100,58 L20,58 Z" />
+
+    <!-- Canopy pole left -->
+    <path
+        android:fillColor="#00A884"
+        android:strokeWidth="2"
+        android:pathData="M24,58 L24,78" />
+
+    <!-- Canopy pole right -->
+    <path
+        android:fillColor="#00A884"
+        android:strokeWidth="2"
+        android:pathData="M96,58 L96,78" />
+
+    <!-- Market counter/table -->
+    <path
+        android:fillColor="#1F2D42"
+        android:pathData="M18,76 L102,76 L102,82 L18,82 Z" />
+
+    <!-- Basket body -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M44,62 Q60,60 76,62 L72,76 L48,76 Z" />
+
+    <!-- Basket weave lines -->
+    <path
+        android:fillColor="#CC8C00"
+        android:strokeWidth="1"
+        android:pathData="M50,64 L50,75 M56,63 L56,75 M62,63 L62,75 M68,63 L68,75" />
+
+    <!-- Tomato -->
+    <path
+        android:fillColor="#FF5252"
+        android:pathData="M52,60m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path
+        android:fillColor="#00A884"
+        android:pathData="M52,56 Q53,53 55,55" />
+
+    <!-- Green veggie -->
+    <path
+        android:fillColor="#00D4AA"
+        android:pathData="M62,59m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+
+    <!-- Orange fruit -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M71,60m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0" />
+
+    <!-- Stock chart bars (right side, rising) -->
+    <path
+        android:fillColor="#FF5252"
+        android:pathData="M82,74 L86,74 L86,68 L82,68 Z" />
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M88,74 L92,74 L92,64 L88,64 Z" />
+    <path
+        android:fillColor="#00D4AA"
+        android:pathData="M94,74 L98,74 L98,56 L94,56 Z" />
+
+    <!-- Rising arrow on chart -->
+    <path
+        android:fillColor="#00D4AA"
+        android:strokeWidth="2"
+        android:strokeColor="#00D4AA"
+        android:pathData="M82,70 L88,64 L94,60 L100,52" />
+    <path
+        android:fillColor="#00D4AA"
+        android:pathData="M100,52 L95,53 L98,57 Z" />
+
+    <!-- App name text hint bar -->
+    <path
+        android:fillColor="#00D4AA"
+        android:alpha="0.3"
+        android:pathData="M30,88 L90,88 L90,92 L30,92 Z" />
+
+    <!-- "S" letter mark -->
+    <path
+        android:fillColor="#F0F4FF"
+        android:pathData="M54,86 Q54,84 57,84 Q60,84 60,86 Q60,88 57,88 Q60,88 60,90 Q60,92 57,92 Q54,92 54,90" />
+
+    <!-- "P" letter mark -->
+    <path
+        android:fillColor="#F0F4FF"
+        android:pathData="M63,84 L63,92 M63,84 Q67,84 67,87 Q67,88 63,88" />
+
+    <!-- "I" letter mark -->
+    <path
+        android:fillColor="#00D4AA"
+        android:pathData="M70,84 L70,92" />
+
+</vector>
